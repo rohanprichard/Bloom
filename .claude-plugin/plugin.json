@@ -1,0 +1,21 @@
+{
+  "name": "bloom",
+  "displayName": "Bloom (English)",
+  "version": "1.0.0",
+  "description": "English translation of the Bloom tutor skills: a personal AI tutor based on Bloom's 2-sigma research. Generates a structured syllabus, teaches one adaptive lesson at a time, and tailors each next lesson to the learner's highlights and feedback. Bundles the bloom-tutor tutoring skill plus six learn-* learning-method skills.",
+  "author": {
+    "name": "Rohan Richard"
+  },
+  "homepage": "https://github.com/rohanprichard/Bloom",
+  "repository": "https://github.com/rohanprichard/Bloom",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agent-skills",
+    "ai-tutor",
+    "education",
+    "adaptive-learning",
+    "socratic-method",
+    "bloom-2-sigma"
+  ]
+}
